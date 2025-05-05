@@ -2,16 +2,47 @@
 ## 最初に
 - 初心者のまったりプレイです、空気を読んで参加してください（指示とかはNG）
 - バージョン1.1 Experimentalでプレイしてます、不具合等あるかもしれませんのでご容赦ください
+- 設定ファイルを編集する手順についても **自己責任** でお願いします。
 - 参加情報をお伝えする関係上、DMを受け取れる人限定になります。（Twitch、X、Discord）
 - サーバーは配信中だけ稼働しています。
-## 参加手順
+## 参加手順 (1、2は事前準備なので2回目以降に参加する場合は不要です）
 ### 1. バージョン1.1 Experimentalへのアップデート
 Steamのゲーム一覧のSatisfactoryを右クリックして、プロパティから「ベータへの参加 - `experimental - experimental`」を選びます  
 ![image](https://github.com/user-attachments/assets/3302b773-ea73-43eb-bc5b-5521b744423b)
-### 2. チャンネルポイントから「ゲームに参加」を選択
+### 2. Satisfactoryの設定変更 (ラグ・同期ずれ対策)
+[こちらのSteamコメント](https://steamcommunity.com/id/sharoru/recommended/526870/) を参考にさせていただきました、ありがとうございます。
+#### 2-1. スタートボタンをクリックして `%localappdata%\FactoryGame\Saved\Config` と入力してEnter(コピペでOK)
+#### 2-2. `Engine.ini`と`Game.ini`をバックアップしておく(コピー → 貼り付けでOK)
+#### 2-3. 以下のファイルを書き換える
+※書き換えるところだけ抜粋しています、もともと記載されていた数字を`104857600`に書き換えてください
+- Engine.ini
+``` ini
+[/Script/Engine.Player]
+ConfiguredInternetSpeed=104857600
+ConfiguredLanSpeed=104857600
+
+[/Script/OnlineSubsystemUtils.IpNetDriver]
+MaxClientRate=104857600
+MaxInternetClientRate=104857600
+
+[/Script/SocketSubsystemEpic.EpicNetDriver]
+MaxClientRate=104857600
+MaxInternetClientRate=104857600
+```
+- Game.ini
+``` ini
+[/Script/Engine.GameNetworkManager]
+TotalNetBandwidth=104857600
+MaxDynamicBandwidth=104857600
+MinDynamicBandwidth=104857600
+```
+#### 2-4. Engine.ini、Game.iniを右クリックしてプロパティから`読み取り専用`に設定
+![image](https://github.com/user-attachments/assets/c2190e28-4601-4cbb-9da6-353b9942aa2c)
+
+### 3. チャンネルポイントから「ゲームに参加」を選択
 配信中にチャンネルポイントを交換したらDMで参加に必要なサーバーの情報をお知らせします。
-### 3. ゲームを起動し、サーバー管理からサーバー追加を選んで、お知らせしたIPアドレスを入力
+### 4. ゲームを起動し、サーバー管理からサーバー追加を選んで、お知らせしたIPアドレスを入力
 ![image](https://github.com/user-attachments/assets/7902ee1c-1244-4ba2-9a0d-805de2702db7)
 - 注意：前回参加したIPアドレスと同じIPアドレスではないかもしれません。前回のサーバー設定が邪魔な場合は消してください。
-### 4. 右下の「ゲームに参加」ボタンをクリック
+### 5. 右下の「ゲームに参加」ボタンをクリック
 パスワードを聞かれたらお知らせしたパスワードを入力してください

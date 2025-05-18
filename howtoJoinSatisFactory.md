@@ -10,8 +10,8 @@
 Steamのゲーム一覧のSatisfactoryを右クリックして、プロパティから「ベータへの参加 - `experimental - experimental`」を選びます  
 ![image](https://github.com/user-attachments/assets/3302b773-ea73-43eb-bc5b-5521b744423b)
 ### 2. Satisfactoryの設定変更 (ラグ・同期ずれ対策)
-[こちらのSteamコメント](https://steamcommunity.com/id/sharoru/recommended/526870/) を参考にさせていただきました、ありがとうございます。
-** 設定変更により不安定になる可能性もあります、必ずバックアップしてください！ **
+[こちらのSteamコメント](https://steamcommunity.com/id/sharoru/recommended/526870/) を参考にさせていただきました、ありがとうございます。  
+**設定変更により不安定になる可能性もあります、必ずバックアップしてください！**
 #### 2-1. スタートボタンをクリックして `%localappdata%\FactoryGame\Saved\Config` と入力してEnter(コピペでOK)
 #### 2-2. `Engine.ini`と`Game.ini`をバックアップしておく(コピー → 貼り付けでOK)
 #### 2-3. 以下のファイルを書き換える
